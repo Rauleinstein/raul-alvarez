@@ -227,7 +227,7 @@ export const translations = {
         caseStudyUrl: '/custodio-digital',
         caseStudyLabel: 'Custodio Digital',
         highlights: [
-          'PowerMark: arquitectura y entrega de plataforma de evaluación asistida por IA (OCR + PLN) con Smartgrade.',
+          'PowerMark: arquitectura y entrega de plataforma de evaluación asistida por IA (OCR + PLN) con Smartgrade; −70 % de tiempo de corrección en el piloto de 18 colegios de Ark Schools.',
           'Custodio Digital: CTO en spin-off de custodia de activos digitales para instituciones públicas.',
           'Windsor Telecom: modernización, CI/CD, pruebas automatizadas y observabilidad.',
           'ScholarPack, Compass+ y stacks educativos en React, PHP, Symfony, Vue, Node, MongoDB, MySQL.',
@@ -261,7 +261,7 @@ export const translations = {
           items: [
             { icon: 'network', text: 'Arquitectura de servicios de IA y flujo de revisión docente' },
             { icon: 'calendar', text: 'Integración con ecosistema educativo y datos de evaluación' },
-            { icon: 'percent', text: 'Consistencia y reducción de tiempo de corrección' },
+            { icon: 'percent', text: '−70 % tiempo de corrección (piloto Ark, 18 colegios); 93 % de precisión en lectura' },
             { icon: 'package', text: 'Entrega en producción con equipos multidisciplinares' },
             { icon: 'userCheck', text: 'Human-in-the-loop donde aplica' },
           ],
@@ -665,7 +665,7 @@ export const translations = {
         caseStudyUrl: '/custodio-digital-en',
         caseStudyLabel: 'Custodio Digital',
         highlights: [
-          'PowerMark: architecture and delivery of AI-assisted grading (OCR + NLP) with Smartgrade integration.',
+          'PowerMark: architecture and delivery of AI-assisted grading (OCR + NLP) with Smartgrade integration; 70%+ less marking time in an 18-school Ark Schools pilot.',
           'Custodio Digital: CTO at spin-off for institutional digital-asset custody.',
           'Windsor Telecom: modernization, CI/CD, automated tests, and observability.',
           'ScholarPack, Compass+, and EdTech stacks across React, PHP, Symfony, Vue, Node, MongoDB, MySQL.',
@@ -699,7 +699,7 @@ export const translations = {
           items: [
             { icon: 'network', text: 'AI service architecture and teacher review flows' },
             { icon: 'calendar', text: 'Integration with EdTech data and assessment workflows' },
-            { icon: 'percent', text: 'Consistency and faster grading cycles' },
+            { icon: 'percent', text: '70%+ less marking time (Ark pilot, 18 schools); 93% reading accuracy' },
             { icon: 'package', text: 'Production delivery with cross-functional teams' },
             { icon: 'userCheck', text: 'Human-in-the-loop where it matters' },
           ],

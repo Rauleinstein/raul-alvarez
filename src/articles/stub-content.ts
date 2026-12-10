@@ -189,7 +189,7 @@ export const ARTICLE_STUB_BODIES: Record<string, { es: StubLangBlock; en: StubLa
     es: {
       kicker: 'PowerMark · Aircury × Smartgrade (Powermark)',
       intro:
-        '**PowerMark** fue una línea de trabajo de IA educativa en Aircury, integrada con Smartgrade. Diseñé y supervisé el trabajo de OCR y PLN para evaluación asistida. La página pública actual de Smartgrade describe marcado online y revisión docente; no atribuyo cifras de precisión ni ahorros.',
+        '**PowerMark** fue una línea de trabajo de IA educativa en Aircury, integrada con Smartgrade. Diseñé y supervisé el trabajo de OCR y PLN para evaluación asistida. La página pública actual de Smartgrade describe marcado online y revisión docente. Según el informe publicado por **Ark Schools** sobre su piloto (de 5 a 18 colegios desde otoño de 2025), el profesorado redujo **más de un 70 %** su tiempo de corrección —**1–2 horas** por evaluación— con **93 %** de precisión en lectura y **88 %** en ciencias y geografía; Ark lo extiende a toda su red desde septiembre de 2026.',
       tech: [
         'OCR',
         'PLN / NLP',
@@ -203,6 +203,7 @@ export const ARTICLE_STUB_BODIES: Record<string, { es: StubLangBlock; en: StubLa
           label: 'Powermark — Smartgrade UK (página oficial)',
           href: 'https://www.smartgrade.co.uk/solutions/ai-auto-marking',
         },
+        { label: 'Ark — el piloto con IA reduce más de un 70 % el tiempo de corrección', href: 'https://arkonline.org/news-item/ai-pilot-cuts-marking-time-more-than-70-percent/' },
         { label: 'Smartgrade', href: 'https://www.smartgrade.com' },
         { label: 'Aircury', href: 'https://www.aircury.com' },
       ],
@@ -230,7 +231,7 @@ export const ARTICLE_STUB_BODIES: Record<string, { es: StubLangBlock; en: StubLa
     en: {
       kicker: 'PowerMark · Aircury × Smartgrade (Powermark)',
       intro:
-        '**PowerMark** was an education-AI workstream at Aircury, integrated with Smartgrade. I designed and oversaw OCR and NLP work for assisted assessment. Smartgrade’s current public page describes online marking and teacher review. I make no accuracy or time-saving claims.',
+        '**PowerMark** was an education-AI workstream at Aircury, integrated with Smartgrade. I designed and oversaw OCR and NLP work for assisted assessment. Smartgrade’s current public page describes online marking and teacher review. According to **Ark Schools**’ published pilot report (5 schools growing to 18 from autumn 2025), teachers cut marking time by **more than 70 %**—**1–2 hours** saved per assessment—with **93 %** accuracy in reading and **88 %** in science and geography; Ark is rolling it out across its network from September 2026.',
       tech: [
         'OCR',
         'NLP',
@@ -244,6 +245,7 @@ export const ARTICLE_STUB_BODIES: Record<string, { es: StubLangBlock; en: StubLa
           label: 'Powermark — Smartgrade UK (official page)',
           href: 'https://www.smartgrade.co.uk/solutions/ai-auto-marking',
         },
+        { label: 'Ark — AI pilot cuts marking time by more than 70%', href: 'https://arkonline.org/news-item/ai-pilot-cuts-marking-time-more-than-70-percent/' },
         { label: 'Smartgrade', href: 'https://www.smartgrade.com' },
         { label: 'Aircury', href: 'https://www.aircury.com' },
       ],

@@ -94,7 +94,7 @@ export const CASE_STUDY_NARRATIVES: Record<string, BilingualCaseStudy> = {
         { title: 'Separar corrección de aprendizaje', body: 'Una evaluación debe producir una marca y ayudar a entender qué necesita atención. El producto público de Smartgrade combina corrección con informes agregados para clase y cohorte.' },
         { title: 'Mantener la revisión docente', body: 'La página pública describe respuestas de baja confianza señaladas para revisión y la posibilidad de que el profesorado modere o anule resultados. También presenta límites de privacidad para los datos enviados a modelos de IA.' },
         { title: 'Conectar OCR y lenguaje', body: 'En Aircury diseñé y supervisé la línea PowerMark de OCR y PLN para respuestas manuscritas y pruebas, junto con integración, calidad de datos y despliegue. Smartgrade presenta actualmente la corrección online; el marcado de papel escaneado figura como siguiente fase.' },
-        { title: 'No confundir producto y métricas', body: 'Powermark es el producto de Smartgrade; PowerMark identifica el trabajo de Aircury descrito en este portfolio. No incluyo porcentajes de precisión ni ahorros de tiempo.' },
+        { title: 'No confundir producto y métricas', body: 'Powermark es el producto de Smartgrade; PowerMark identifica el trabajo de Aircury descrito en este portfolio. Las únicas cifras que cito son las que Ark Schools publicó sobre su piloto, enlazadas como fuente.' },
       ],
     },
     en: {
@@ -105,7 +105,7 @@ export const CASE_STUDY_NARRATIVES: Record<string, BilingualCaseStudy> = {
         { title: 'Connect marking with learning', body: 'An assessment must produce a mark and help people see what needs attention. Smartgrade’s public product page combines marking with aggregated class and cohort reports.' },
         { title: 'Keep teachers in the review loop', body: 'The public page describes low-confidence answers flagged for review and teacher moderation or override. It also states privacy limits for data sent to AI models.' },
         { title: 'Connect OCR and language processing', body: 'At Aircury, I designed and oversaw the PowerMark OCR and NLP work for handwritten responses and tests, plus integration, data quality, and delivery. Smartgrade currently presents online marking; scanned-paper marking is listed as a later phase.' },
-        { title: 'Keep product claims distinct', body: 'Powermark is Smartgrade’s product. PowerMark names the Aircury work described in this portfolio. I do not claim accuracy percentages or time savings.' },
+        { title: 'Keep product claims distinct', body: 'Powermark is Smartgrade’s product. PowerMark names the Aircury work described in this portfolio. The only figures I cite are the ones Ark Schools published about its pilot, linked as the source.' },
       ],
     },
   },
