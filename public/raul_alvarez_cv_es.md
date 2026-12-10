@@ -21,7 +21,7 @@ me@raul-alvarez.es · +34669254258 · linkedin.com/in/raulalvarezhinojosa · Gra
 *Head of Artificial Intelligence · Granada, Andalucía, España · Sep 2025 - Actualidad*
 
 - Arquitectura y despliegue de una plataforma de evaluación lectora asistida por IA usando OpenRouter y Symfony, integrada con Smartgrade para automatizar evaluaciones.
-- Desarrollo de paneles de feedback consolidado y lógica de corrección estandarizada, reduciendo el tiempo de corrección manual y aumentando la consistencia de las evaluaciones para docentes.
+- Desarrollo de paneles de feedback consolidado y lógica de corrección estandarizada, reduciendo más de un 70 % el tiempo de corrección en un piloto con 18 colegios de Ark Schools (93 % de precisión en lectura, 88 % en ciencias y geografía), con despliegue en toda la red desde septiembre de 2026.
 - Dirección de la arquitectura de producto AI-native para soluciones EdTech, mejorando la productividad docente y la escalabilidad de la plataforma.
 
 ### Aircury

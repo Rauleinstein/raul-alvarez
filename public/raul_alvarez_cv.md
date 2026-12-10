@@ -21,7 +21,7 @@ me@raul-alvarez.es · +34669254258 · linkedin.com/in/raulalvarezhinojosa · Gra
 *Head of Artificial Intelligence · Granada, Andalusia, Spain · Sep 2025 – Present*
 
 - Architected and deployed an AI-driven Reading assessment platform utilizing OpenRouter and Symfony, integrated with Smartgrade to automate reading assessments.
-- Developed consolidated feedback dashboards and standardized grading logic, resulting in a significant reduction in manual grading time and higher evaluation consistency for educators.
+- Developed consolidated feedback dashboards and standardized grading logic, cutting marking time by over 70% in an 18-school Ark Schools pilot (93% accuracy in reading, 88% in science and geography), leading to a network-wide rollout from September 2026.
 - Directed the AI-native product architecture for EdTech solutions, driving a measurable increase in educator productivity and platform scalability.
 
 ### Aircury
